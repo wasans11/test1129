@@ -15,7 +15,7 @@ from weather_auto import get_future_weather_calendar, now_kst_naive
 st.set_page_config(page_title="무잉 발주 도우미", page_icon="🧊", layout="wide")
 
 # ───────────────────────── 설정 ─────────────────────────
-MODEL_DIR = "model_잠실점_catboost"
+MODEL_DIR = "."
 DATA_PATH = "data.csv"  # 학습에 쓴 최종 표 (날짜, 상품ID, 카테고리, 판매수량 + 변수들)
 STORE_NAME = "잠실점"
 STORE_LAT, STORE_LON = 37.5133, 127.1002
